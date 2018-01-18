@@ -16,8 +16,8 @@ depends on filters, registration, ndt_cpu, ndt_gpu. velodyne_pointcloud and autw
     - removed the run dependency with common, added PCL build, run time dependency and added install targets.                  
     - [x] fixed   
   - **ndt_cpu**:    
-  - removed the run dependency with common, added PCL build, run time dependency and added install targets.                  
-  - [x] fixed              
-fixed with following todo's: 
--[ ] 
+    - removed the unused dependency with velodyne_pointcloud and common, added install targets.             
+    - [x] fixed              
+  fixed with following todo's: 
+  -[ ] 
 
