@@ -1,4 +1,4 @@
-- point_downsampler 
-is fixed
+- point_downsampler --> is fixed
 
-- pointgrey
+- pointgrey:                     
+[] the scripts folder should be renamed to launch and fix the corresponding paths
