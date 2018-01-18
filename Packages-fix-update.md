@@ -3,7 +3,7 @@
 
 - pointgrey:                      
 fixed with following todo's:
-- [ ] for opencv depend on "cv_bridge", http://wiki.ros.org/opencv3 (package.xml)                     
+- [x] for opencv depend on "cv_bridge", http://wiki.ros.org/opencv3 (package.xml)                     
 - [ ] the scripts folder should be renamed to launch and fix the corresponding paths                       
 - [ ] rename the package folder to autoware_pointgrey_drivers
 - [ ] change the handling of if condition to check for pointgrey sdk 
