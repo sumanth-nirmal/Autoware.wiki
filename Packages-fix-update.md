@@ -17,7 +17,12 @@ depends on filters, registration, ndt_cpu, ndt_gpu. velodyne_pointcloud and autw
     - [x] fixed   
   - **ndt_cpu**:    
     - removed the unused dependency with velodyne_pointcloud and common, added install targets.             
-    - [x] fixed              
+    - [x] fixed  
+  - **ndt_gpu**:    
+    - removed the unused dependency with velodyne_pointcloud and common, added install targets.  
+    - **This package cannot be run on ros buildfarm, as this depends on cuda.**           
+    - [x] fixed    
+             
   fixed with following todo's: 
   -[ ] 
 
