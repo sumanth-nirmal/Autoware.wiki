@@ -1,13 +1,23 @@
-- point_downsampler:                
-- [x] fixed
+- **point_downsampler**:                
+  - [x] fixed
 
-- pointgrey:                      
+- **pointgrey**:                      
 fixed with following todo's:
-- [x] for opencv depend on "cv_bridge", http://wiki.ros.org/opencv3 (package.xml)                     
-- [ ] the scripts folder should be renamed to launch and fix the corresponding paths  
-- [ ] change the install directory from scripts to launch in package.xml                     
-- [ ] rename the package folder to autoware_pointgrey_drivers
-- [ ] change the handling of if condition to check for pointgrey sdk 
-- [ ] test the ladybug sdk (unable to test it)
+  - [x] for opencv depend on "cv_bridge", http://wiki.ros.org/opencv3 (package.xml)                     
+  - [ ] the scripts folder should be renamed to launch and fix the corresponding paths  
+  - [ ] change the install directory from scripts to launch in package.xml                     
+  - [ ] rename the package folder to autoware_pointgrey_drivers
+  - [ ] change the handling of if condition to check for pointgrey sdk 
+  - [ ] test the ladybug sdk (unable to test it)
 
-- ndt_localizer:
+- **ndt_localizer**:                   
+depends on filters, registration, ndt_cpu, ndt_gpu. velodyne_pointcloud and autware_msgs.       
+  - **filters**: 
+    - removed the run dependency with common, added PCL build, run time dependency and added install targets.                  
+    - [x] fixed   
+  - **ndt_cpu**:    
+  - removed the run dependency with common, added PCL build, run time dependency and added install targets.                  
+  - [x] fixed              
+fixed with following todo's: 
+-[ ] 
+
