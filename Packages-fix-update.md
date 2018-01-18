@@ -6,3 +6,5 @@
 - [ ] rename the package folder to autoware_pointgrey_drivers
 - [ ] change the handling of if condition to check for pointgrey sdk 
 - [ ] test the ladybug sdk (unable to test it)
+
+- ndt_localizer:
