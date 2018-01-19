@@ -25,7 +25,8 @@ depends on filters, registration, ndt_cpu, ndt_gpu. velodyne_pointcloud and autw
   - **registration**:    
     - removed the unused dependency with velodyne_pointcloud and common         
     - [x] fixed  
-  - **ndt_tku**:    
+  - **ndt_tku**: 
+    - added glut dep   
     - [x] fixed  
   - **registration**:    
     - removed the unused dependency with velodyne_pointcloud and common         
