@@ -52,3 +52,10 @@ This package depends on autoware_msgs, tablet_socket_msgs, vector_map_msgs, rosc
   - [x] fixed       
 
 
+- **lane_planner**                       
+This package depends on autoware_msgs, tablet_socket_msgs, vector_map_msgs, roscompile, runtime_manager, vector_map, libvectormap, vector_map_server, waypoint_follower, road_wizard 
+  - **libvectormap:**
+    - [x] changed the library to build as libvectormap       
+    - [x] fixed 
+  - [x] fixed   
+
