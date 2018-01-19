@@ -32,6 +32,13 @@ depends on filters, registration, ndt_cpu, ndt_gpu. velodyne_pointcloud and autw
     - removed the unused dependency with velodyne_pointcloud and common         
     - [x] fixed  
              
-  added env variable to extract ros distro, fixed with following todo's:                                
+  fixed (added env variable to extract ros distro) with following todo's:                                 
   - [ ] too many if defs for building the executables
 
+- **runtime_manager**                       
+This package depends on vector_map, vector_map_msgs, autoware_msgs, tablet_socket_msgs
+  - **tablet_socket_msgs:**
+    - [x] fixed
+Fixed with following todo's:                   
+  - [ ] move all the launch files to launch folder and add install path in cmake   
+  - [ ] move all the launch files to launch folder and add install path in cmake   
