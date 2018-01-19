@@ -38,7 +38,8 @@ depends on filters, registration, ndt_cpu, ndt_gpu. velodyne_pointcloud and autw
 - **runtime_manager**                       
 This package depends on vector_map, vector_map_msgs, autoware_msgs, tablet_socket_msgs
   - **tablet_socket_msgs:**
-    - [x] fixed
+    - [x] fixed               
+                        
 Fixed with following todo's:                   
   - [ ] move all the launch files to launch folder and add install path in cmake   
-  - [ ] move all the launch files to launch folder and add install path in cmake   
+  - [ ] enable the runtime dependencies after all packages are fixed
