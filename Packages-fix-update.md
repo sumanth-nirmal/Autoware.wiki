@@ -25,6 +25,11 @@ depends on filters, registration, ndt_cpu, ndt_gpu. velodyne_pointcloud and autw
   - **registration**:    
     - removed the unused dependency with velodyne_pointcloud and common         
     - [x] fixed  
+  - **ndt_tku**:    
+    - [x] fixed  
+  - **registration**:    
+    - removed the unused dependency with velodyne_pointcloud and common         
+    - [x] fixed  
              
   added env variable to extract ros distro, fixed with following todo's:                                
   - [ ] too many if defs for building the executables
