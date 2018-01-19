@@ -40,6 +40,15 @@ This package depends on vector_map, vector_map_msgs, autoware_msgs, tablet_socke
   - **tablet_socket_msgs:**
     - [x] fixed               
                         
-Fixed with following todo's:                   
+  Fixed with following todo's:                   
   - [ ] move all the launch files to launch folder and add install path in cmake   
   - [ ] enable the runtime dependencies after all packages are fixed
+
+- **road_wizard**                       
+This package depends on autoware_msgs, tablet_socket_msgs, vector_map_msgs, roscompile, runtime_manager, vector_map, libvectormap, vector_map_server, waypoint_follower, road_wizard 
+  - **libvectormap:**
+    - [x] changed the library to build as libvectormap       
+    - [x] fixed 
+  - [x] fixed       
+
+
