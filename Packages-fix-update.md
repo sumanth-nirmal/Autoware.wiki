@@ -1,4 +1,4 @@
-- **point_downsampler**:                
+- **points_downsampler**:                
   - [x] fixed
 
 - **pointgrey**:                      
