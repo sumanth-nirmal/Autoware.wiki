@@ -61,3 +61,5 @@ This package depends on autoware_msgs, tablet_socket, tablet_socket_msgs, vector
   - [x] fixed   
 
 - **astar_planner**
+This package depends on waypoint_follower, vector_map, vector_map_msgs, autoware_msgs, tablet_socket_msgs
+  - [x] fixed
