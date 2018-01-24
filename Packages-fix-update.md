@@ -60,3 +60,4 @@ This package depends on autoware_msgs, tablet_socket, tablet_socket_msgs, vector
     - [x] fixed 
   - [x] fixed   
 
+- **astar_planner**
