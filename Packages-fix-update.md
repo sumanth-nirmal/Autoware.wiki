@@ -67,3 +67,8 @@ This package depends on waypoint_follower, vector_map, vector_map_msgs, autoware
 - **waypoint_maker**                 
 This package depends on   waypoint_follower, vector_map, lane_planner, autoware_msgs
   - [x] fixed
+
+- **as**             
+This package depends on dbw_mkz_msgs    
+  - removed the explicit check of 'module_comm_msgs' in CMakeLists.txt, this is not required as it is dependecy build will ofcourse fail.
+  - [x] fixed 
