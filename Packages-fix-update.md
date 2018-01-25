@@ -40,7 +40,7 @@ This package depends on vector_map, vector_map_msgs, autoware_msgs, tablet_socke
   - **tablet_socket_msgs:**
     - [x] fixed               
                         
-  Fixed with following todo's:                   
+  Fixed with following todos:                   
   - [ ] move all the launch files to launch folder and add install path in cmake   
   - [ ] enable the runtime dependencies after all packages are fixed
 
@@ -70,7 +70,7 @@ This package depends on   waypoint_follower, vector_map, lane_planner, autoware_
 
 - **as**             
 This package depends on dbw_mkz_msgs    
-  - [x] removed the explicit check of 'module_comm_msgs' in CMakeLists.txt, this is not required as it is dependecy build will ofcourse fail.
+  - [x] removed the explicit check of 'module_comm_msgs' in CMakeLists.txt, this is not required as it is dependency build will of course fail.
   - [x] fixed 
 
 - **image_processor**
