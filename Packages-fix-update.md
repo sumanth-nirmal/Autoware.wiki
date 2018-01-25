@@ -76,3 +76,8 @@ This package depends on dbw_mkz_msgs
 - **image_processor**
   - [x] corrected the install targets and dependecies
   - [x] fixed
+
+- **xsens**
+This package depends on custom_msgs
+  - [x] fixed
+
