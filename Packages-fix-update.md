@@ -72,3 +72,7 @@ This package depends on   waypoint_follower, vector_map, lane_planner, autoware_
 This package depends on dbw_mkz_msgs    
   - [x] removed the explicit check of 'module_comm_msgs' in CMakeLists.txt, this is not required as it is dependecy build will ofcourse fail.
   - [x] fixed 
+
+- **image_processor**
+  - [x] corrected the install targets and dependecies
+  - [x] fixed
