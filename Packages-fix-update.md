@@ -79,5 +79,9 @@ This package depends on dbw_mkz_msgs
 
 - **xsens**
 This package depends on custom_msgs
+  - **custom_msgs:**      
+    - [x] fixed 
   - [x] fixed
 
+- **points_preprocessor**
+This package depends on 
