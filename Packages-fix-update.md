@@ -84,4 +84,13 @@ This package depends on custom_msgs
   - [x] fixed
 
 - **points_preprocessor**
-This package depends on 
+  - [x] fixed
+
+- **decision_maker**
+This package depends on `autoware_msgs` `vector_map_msgs` `amathutils` `state` `vector_map` 
+  - **amathutils:**
+      - [x] fixed
+  - **state:**
+      - [x] fixed
+  - [x] fixed
+ 
